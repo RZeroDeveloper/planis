@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planis Updates: What's New in the Travel Tracker App</title>
+<link rel="canonical" href="https://rzerodeveloper.github.io/planis/changelog.html">
+<meta name="description" content="Release notes for Planis, the free offline travel tracker: saved places, travel lists, badges, approximate dates and every improvement version by version.">
+<link rel="icon" href="icon.png" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<script src="script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap site-bar">
+    <a class="logo" href="index.html">
+      <img class="logo-img" src="icon.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <svg style="display:none" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#0bc90f"/></svg>
+      Planis
+    </a>
+    <nav class="pill"><a href="index.html">Home</a><a href="index.html#features">Features</a><a href="index.html#faq">FAQ</a><a href="changelog.html">Updates</a></nav>
+    <div class="header-actions">
+      <details class="prefs">
+        <summary aria-label="Appearance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor" stroke="none"/></svg></summary>
+        <div class="prefs-panel">
+          <div class="prefs-label">Theme</div>
+          <div class="seg" role="group" aria-label="Theme">
+            <button data-theme-set="system" aria-pressed="true">System</button>
+            <button data-theme-set="light" aria-pressed="false">Light</button>
+            <button data-theme-set="dark" aria-pressed="false">Dark</button>
+          </div>
+          <div class="prefs-label">Accent color</div>
+          <div class="swatches" role="group" aria-label="Accent color">
+            <button class="swatch" style="background:#12CC80FF" data-c="#12CC80FF" aria-label="Green" aria-pressed="true"></button>
+            <button class="swatch" style="background:#CC8212FF" data-c="#CC8212FF" aria-label="Orange" aria-pressed="false"></button>
+            <button class="swatch" style="background:#12BCCCFF" data-c="#12BCCCFF" aria-label="Cyan" aria-pressed="false"></button>
+            <button class="swatch" style="background:#B912CCFF" data-c="#B912CCFF" aria-label="Magenta" aria-pressed="false"></button>
+            <button class="swatch" style="background:#CC1812FF" data-c="#CC1812FF" aria-label="Red" aria-pressed="false"></button>
+          </div>
+        </div>
+      </details>
+      <a class="btn btn-primary btn-small" href="https://play.google.com/store/apps/details?id=com.rzerodev.planis" target="_blank" rel="noopener">Get the app</a>
+    </div>
+  </div>
+  <div class="fade-line"></div>
+</header>
+
+<main>
+  <section class="legal">
+    <div class="wrap"><div class="legal-inner">
+      <a class="back-link" href="index.html">&larr; Back to home</a>
+      <h1>Planis Updates</h1>
+      <p class="updated">Release notes, from the newest to the oldest version.</p>
+
+      <div class="legal-body card">
+        <!-- NUOVE VERSIONI: incolla qui sopra, prima del blocco più recente -->
+
+        <h2 id="v1-15">Version 1.15</h2>
+        <p>Updates from 1.14.6 to 1.15.9</p>
+        <ul>
+          <li><strong>Saved places:</strong> the former favorite cities screen is now split into Wishlist, for places you want to visit, and Loved places, for the ones close to your heart. You can write why you saved each place, filter, sort and hide the ones already visited.</li>
+          <li><strong>Saved places on the map:</strong> a new button next to the Countries/Cities switch shows your wishlist and loved places on the map. Places you have already visited are not repeated.</li>
+          <li><strong>Travel lists:</strong> group wishlist places into lists with an emoji of your choice, put them in the order you want and turn a list into a multi-stop trip in one tap.</li>
+          <li><strong>Places lived:</strong> keep the history of the cities you have lived in, with optional start and end dates for each stay. When you change your home city, the previous period is closed automatically.</li>
+          <li><strong>Visited a wishlist place?</strong> Planis asks if you want to move it to your loved places, and the place leaves the wishlist either way.</li>
+          <li><strong>Badges:</strong> the "Local tourist" badge now uses the dates of your places lived, and a new badge rewards the wishlist places you manage to visit.</li>
+          <li><strong>Exclusive badges:</strong> limited-time badges you can only earn in a specific period, including the yearly Planis birthday badge, which levels up every year you open the app during the celebration.</li>
+          <li><strong>Backup:</strong> export and import now include saved places, travel lists, places lived and badge progress.</li>
+          <li><strong>Tutorials:</strong> updated for every screen that changed.</li>
+        </ul>
+
+        <h2 id="v1-14">Version 1.14</h2>
+        <p>Updates from 1.13.4 to 1.14.6</p>
+        <ul>
+          <li><strong>Approximate dates:</strong> don't remember the exact date of a trip? Save just the month and year, only the year, or no date at all. These trips still color the map and count in your overall statistics.</li>
+          <li><strong>New transport selector:</strong> pick the means of transport from a clear grid, now including camper, ferry, taxi and other.</li>
+          <li><strong>Seasonal app icons:</strong> the app icon and splash logo change automatically for Christmas, Valentine's Day, Easter, summer and Halloween, with a small decoration on the map.</li>
+        </ul>
+      </div>
+    </div></div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fade-line" style="margin:0"></div>
+    <div class="footer-grid">
+      <span>© <span id="anno"></span> Planis — R. Zero Dev</span>
+      <div class="footer-links"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="mailto:r.zero.developer@gmail.com">Contact</a></div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
